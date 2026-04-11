@@ -1,6 +1,6 @@
 \# 🛡️ Discord Status Manager v4.0
 
-\*\*A smart, high-performance Rich Presence controller developed by \[ponchikz12]
+\*\*A smart, high-performance Rich Presence controller\*\*
 
 
 This application automatically manages your Discord status based on your window activity. It features a modern UI styled after the Discord desktop client and includes advanced filtering to prevent false positives.
